@@ -29,7 +29,7 @@ class GridFieldDetailFormItemRequestExtension extends Extension
                 $page = $obj->getPage();
                 if ($page && $page instanceof SiteTree) {
                     $link = $page->getCMSEditLink();
-                    $random = rand(100000, 999999);
+                    $random = random_int(100000, 999999);
                     $actions->push(
                         LiteralField::create(
                             'BackToPage',
