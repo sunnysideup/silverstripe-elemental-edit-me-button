@@ -20,7 +20,8 @@
   ],
   "require": {
     "silverstripe/recipe-cms": "^6.0",
-    "dnadesign/silverstripe-elemental": "^6.0"
+    "dnadesign/silverstripe-elemental": "^6.0",
+    "silverstripe/framework": "^6.3.10"
   },
   "autoload": {
     "psr-4": {

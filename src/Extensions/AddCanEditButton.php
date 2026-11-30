@@ -37,7 +37,7 @@ class AddCanEditButton extends Extension
                     if ($elementIds !== []) {
                         Requirements::customScript(
                             '
-                                const ElementalEditMeButtonIds = ' . json_encode($elementIds) . ';
+                                const ElementalEditMeButtonIds = ' . json_encode($elementIds, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) . ';
                                 const ElementalEditMeButtonPageID = ' . $page->ID . ';',
                             'ElementalEditMeButton_ids'
                         );
