@@ -8,13 +8,13 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/elemental-edit-me-button/d/monthly)](https://packagist.org/packages/sunnysideup/elemental-edit-me-button)
 
 
-## Documentation
+## TL;DR
 
+### Gotchas:
 
+your element needs to be position relative or similar for the button to work.
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/elemental-edit-me-button/classes.xhtml)
+Otherwise installs without any fixes
 
 
 ## Requirements
